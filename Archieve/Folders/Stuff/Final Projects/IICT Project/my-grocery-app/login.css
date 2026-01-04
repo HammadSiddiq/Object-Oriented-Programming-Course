@@ -1,0 +1,43 @@
+.signin-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    width: 100wh;
+    background-image: url('https://wallup.net/wp-content/uploads/2018/09/26/8083-black-texture-748x468.jpg');
+    padding-top: 6%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    gap: 3rem;
+    color: white;
+}
+
+.signin-ist-span {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+input {
+    padding: .5rem;
+    width: 90%;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 5px;
+}
+
+.signin-container>span {}
+
+@media (max-width:459px) {
+    .login-btns {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+    }
+}

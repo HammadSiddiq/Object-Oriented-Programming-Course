@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+.home-container {
+  background-image: url('https://wallup.net/wp-content/uploads/2018/09/26/8083-black-texture-748x468.jpg');
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+
+.navbar {
+  height: 90px;
+  background-color: #ffd500;
+}
+
+.navbar div>h1 {
+  margin-left: 20px;
+}
+
+.navbar div>h1:hover {
+  text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #e60073, 0 0 40px #e60073, 0 0 50px #e60073, 0 0 60px #e60073, 0 0 70px #e60073;
+  cursor: pointer;
+  transition: .5s;
+}
+
+.card-custom-btn {
+  background-color: #ffd500 !important;
+  color: black !important;
+}
+
+
+.navbar-right {
+  width: 60%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+
+  justify-content: space-evenly;
+}
+
+.navbar-right>a {
+  text-decoration: none;
+  color: black;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bold;
+  letter-spacing: 5px;
+  font-family: 'Orbitron', sans-serif;
+
+}
+
+.navbar-right>a:hover {
+  text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #e5ff71, 0 0 20px #f0ff4e, 0 0 25px #ffe627, 0 0 60px #ffd500, 0 0 70px #e60073;
+  cursor: pointer;
+  transition: .5s;
+}
+
+.home-section-1 {
+  height: 40vh;
+  display: flex;
+  padding: 10px;
+  margin-top: 4rem;
+
+}
+
+
+
+.home-section-1-left {
+
+  flex: 1;
+  margin-right: 20px;
+
+}
+
+.home-section-1-left>ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.home-section-1-left>ul>li {
+  box-shadow: 2px 1px 6px 2px rgb(255, 230, 86);
+  display: flex;
+  justify-content: space-evenly;
+  color: rgb(255, 226, 36);
+  height: 20px;
+
+
+
+}
+
+.home-section-1-left>ul>li>img {
+  width: 20px;
+  height: 20px;
+
+}
+
+
+
+.home-section-1-right {
+  flex: 8;
+  background-image: url('https://cdn.shopify.com/s/files/1/0572/4779/3329/files/pepsi-Banner_1024x1024.jpg?v=1643955258');
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 30px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, .12), 0 4px 8px rgba(0, 0, 0, .06);
+  box-shadow: rgba(255, 225, 0, 0.949) 0px 5px 15px;
+
+}
+
+
+.home-section-2 {
+  margin-top: 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: 7rem;
+
+}
+
+.card {
+  margin: 1rem;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, .12), 0 4px 8px rgba(0, 0, 0, .06);
+}
+
+.card:hover {
+  transform: scale(1.05);
+  transition: 1s;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, .12), 0 4px 8px rgba(0, 0, 0, .06);
+}
+
+.card>img {
+  height: 100%
+}
+
+
+
+
+
+@media (max-width:830px) {
+  .home-section-1 {
+    flex-direction: column;
+  }
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.footer {
+  background-color: rgb(40, 37, 37);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 3rem;
+  width: 100vw;
+
+}
+
+.footer div {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.footer div ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}

@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+.topsellersmain {
+  min-height: 100vh;
+  text-align: center;
+}
+
+.topsellers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  justify-content: center;
+  margin-top: 5rem;
+}
+
+
+.navbar {
+  height: 90px;
+  background-color: #ffd500;
+}
+
+.navbar div>h1 {
+  margin-left: 20px;
+}
+
+.navbar div>h1:hover {
+  text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #e60073, 0 0 40px #e60073, 0 0 50px #e60073, 0 0 60px #e60073, 0 0 70px #e60073;
+  cursor: pointer;
+  transition: .5s;
+}
+
+.card-custom-btn {
+  background-color: #ffd500 !important;
+  color: black !important;
+}
+
+
+.navbar-right {
+  width: 60%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+
+  justify-content: space-evenly;
+}
+
+.navbar-right>a {
+  text-decoration: none;
+  color: black;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bold;
+  letter-spacing: 5px;
+  font-family: 'Orbitron', sans-serif;
+
+}
+
+.navbar-right>a:hover {
+  text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #e5ff71, 0 0 20px #f0ff4e, 0 0 25px #ffe627, 0 0 60px #ffd500, 0 0 70px #e60073;
+  cursor: pointer;
+  transition: .5s;
+}
+
+.topsellers .card img {
+  height: 100%;
+}
+
+.footer {
+  background-color: rgb(40, 37, 37);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 3rem
+}
+
+.footer div {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.footer div ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}

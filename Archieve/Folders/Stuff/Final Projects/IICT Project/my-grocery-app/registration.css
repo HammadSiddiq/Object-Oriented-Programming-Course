@@ -1,0 +1,75 @@
+.registration-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100vw;
+    min-height: 100vh;
+    background-image: url('https://wallup.net/wp-content/uploads/2018/09/26/8083-black-texture-748x468.jpg');
+    padding-top: 2%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    padding-bottom: 20px;
+}
+
+.registration-container>img {
+    width: 60px;
+}
+
+.reg-form {
+    display: flex;
+    flex-direction: column;
+    width: 33%;
+
+
+}
+
+form input {
+    padding: .5rem;
+    margin-bottom: 15px;
+}
+
+.f-l-name-input {
+    display: flex;
+}
+
+.sub {
+    display: flex;
+    align-items: center;
+}
+
+.fa-gm-btns {
+    margin-left: 15%;
+    margin: 10px;
+}
+
+@media screen and (max-width : 850px) {
+    .reg-form {
+        width: 80%;
+        border: solid green;
+    }
+
+    .f-l-name-input {
+        display: grid;
+    }
+}
+
+.footer {
+    background-color: rgb(40, 37, 37);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 3rem
+}
+
+.footer div {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.footer div ul {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
